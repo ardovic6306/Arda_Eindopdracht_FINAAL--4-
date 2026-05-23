@@ -1,0 +1,421 @@
+body {
+
+  background-color: #d7d0b0;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  color: black;
+
+  overflow-x: hidden;
+}
+
+/* MAIN */
+
+.homepage-layout {
+
+  width: 100%;
+
+  max-width: 1450px;
+
+  margin: auto;
+
+  padding: 20px 25px;
+}
+
+/* LEFT */
+
+.left-side {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 35px;
+}
+
+/* LOGO */
+
+.main-logo {
+
+  width: 90px;
+
+  border-radius: 50%;
+}
+
+/* NAV */
+
+.top-nav {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+.top-nav nav {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.top-nav a {
+
+  text-decoration: none;
+
+  color: black;
+
+  font-size: 14px;
+}
+
+.top-nav a:hover {
+
+  color: #c26a22;
+}
+
+/* SEARCH */
+
+.search-box input {
+
+  width: 140px;
+
+  padding: 8px;
+
+  border-radius: 8px;
+
+  border: 2px solid black;
+}
+
+/* HERO */
+
+.hero-text {
+
+  text-align: center;
+}
+
+.hero-text h1 {
+
+  font-size: 64px;
+
+  line-height: 1.2;
+
+  margin-bottom: 25px;
+}
+
+/* BUTTON */
+
+.shop-button {
+
+  display: inline-block;
+
+  margin-top: 20px;
+
+  margin-bottom: 40px;
+
+  background-color: #6b7332;
+
+  color: white;
+
+  padding: 14px 22px;
+
+  border-radius: 10px;
+
+  text-decoration: none;
+
+  font-weight: bold;
+}
+
+/* HERO TEXT */
+
+.hero-text p {
+
+  font-size: 24px;
+
+  line-height: 1.7;
+
+  margin-top: 35px;
+}
+
+/* SECTION TITLE */
+
+.section-title {
+
+  font-size: 40px;
+}
+
+/* PRODUCTS */
+
+.product-preview {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 25px;
+
+  width: 100%;
+}
+
+/* CARD */
+
+.preview-card {
+
+  background-color: white;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  transition: 0.3s;
+
+  cursor: pointer;
+}
+
+/* HOVER EFFECT DESKTOP */
+
+@media (min-width: 1000px) {
+
+  .preview-card:hover {
+
+    transform: scale(1.03);
+  }
+
+}
+
+.preview-card img {
+
+  width: 100%;
+
+  height: 320px;
+
+  object-fit: cover;
+
+  display: block;
+}
+
+.large-card img {
+
+  height: 600px;
+}
+
+/* CARD INFO */
+
+.card-info {
+
+  background-color: white;
+
+  padding: 15px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.card-info h3 {
+
+  font-size: 22px;
+
+  margin-bottom: 5px;
+}
+
+.card-info p {
+
+  color: gray;
+
+  font-size: 14px;
+}
+
+/* BIO */
+
+.bio-card {
+
+  background-color: white;
+
+  border: 2px solid black;
+
+  border-radius: 12px;
+
+  padding: 20px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+
+  gap: 20px;
+}
+
+.bio-card img {
+
+  width: 120px;
+
+  height: 120px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+}
+
+.bio-card p {
+
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+.footer {
+
+  text-align: center;
+
+  padding: 30px;
+}
+
+/* DESKTOP */
+
+@media (min-width: 1000px) {
+
+  .homepage-layout {
+
+    padding: 35px 45px;
+  }
+
+  .left-side {
+
+    display: grid;
+
+    grid-template-columns: 1.15fr 1fr;
+
+    align-items: start;
+
+    gap: 45px;
+  }
+
+  /* HERO */
+
+  .hero-text {
+
+    text-align: left;
+  }
+
+  .hero-text h1 {
+
+    max-width: 650px;
+  }
+
+  .hero-text p {
+
+    max-width: 600px;
+
+    font-size: 26px;
+  }
+
+  /* BUTTON */
+
+  .shop-button {
+
+    margin-top: 25px;
+
+    margin-bottom: 40px;
+  }
+
+  /* NAV */
+
+  .top-nav {
+
+    flex-direction: row;
+
+    justify-content: space-between;
+
+    grid-column: 2;
+
+    width: 100%;
+  }
+
+  .top-nav nav {
+
+    flex-direction: row;
+
+    gap: 30px;
+  }
+
+  /* LOGO */
+
+  .main-logo {
+
+    grid-column: 1;
+  }
+
+  /* HERO POSITION */
+
+  .hero-text {
+
+    grid-column: 1;
+  }
+
+  /* PRODUCTS */
+
+  .section-title {
+
+    display: none;
+  }
+
+  .product-preview {
+
+    grid-column: 2;
+
+    grid-row: 2 / span 2;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+  }
+
+  .large-card {
+
+    grid-row: span 2;
+  }
+
+  /* BIO */
+
+  .bio-card {
+
+    grid-column: 1;
+
+    flex-direction: row;
+
+    text-align: left;
+
+    max-width: 650px;
+
+    align-self: end;
+
+    margin-top: 100px;
+  }
+
+}
+
+/* PRODUCT CARD LINK */
+
+.preview-card-link {
+
+  text-decoration: none;
+
+  color: inherit;
+
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "image": "../Afbeeldingen/Autos/g63.jpg",
+    "name": "Mercedes G63 AMG",
+    "shortDescription": "Luxe SUV",
+    "description": "De Mercedes G63 AMG combineert brute kracht met ultieme luxe. Deze premium SUV beschikt over een krachtige V8 Biturbo motor en een exclusief interieur met high-end afwerking. Dankzij de combinatie van offroad capaciteiten en sportieve prestaties is de G63 één van de meest iconische SUV's ter wereld. Het moderne infotainmentsysteem, de luxe zetels en de agressieve AMG styling maken deze wagen perfect voor bestuurders die comfort en prestaties willen combineren.",
+    "material": "Premium leder, carbon accenten en AMG performance onderdelen",
+    "dimensions": "Lengte: 4.9 meter, Breedte: 2 meter, Hoogte: 1.95 meter",
+    "price": 175000
+  },
+
+  {
+    "id": 2,
+    "image": "../Afbeeldingen/Autos/tesla.jpg",
+    "name": "Tesla Model S",
+    "shortDescription": "Elektrische wagen",
+    "description": "De Tesla Model S biedt extreme acceleratie, innovatieve technologie en een volledig elektrische rijervaring. Dankzij de indrukwekkende batterijcapaciteit geniet u van een groot rijbereik en razendsnelle prestaties. Het minimalistische interieur met groot touchscreen zorgt voor een moderne uitstraling en maximaal comfort. De wagen beschikt over geavanceerde rijhulpsystemen en combineert duurzaamheid met pure snelheid.",
+    "material": "Premium interieur, aluminium afwerking en elektrisch performance systeem",
+    "dimensions": "Lengte: 5 meter, Breedte: 1.96 meter, Hoogte: 1.44 meter",
+    "price": 120000
+  },
+
+  {
+    "id": 3,
+    "image": "../Afbeeldingen/Autos/skyline.jpg",
+    "name": "Nissan Skyline R34",
+    "shortDescription": "Japanse sportwagen",
+    "description": "De Nissan Skyline R34 is een legendarische Japanse sportwagen die wereldwijd bekendstaat om zijn iconische design en krachtige RB26 motor. Deze wagen is enorm populair binnen de JDM cultuur en wordt beschouwd als een droomauto voor echte autoliefhebbers. Dankzij de combinatie van snelheid, tuningmogelijkheden en unieke uitstraling blijft de Skyline R34 een tijdloze klassieker.",
+    "material": "Lichtgewicht sportonderdelen en hoogwaardige Japanse afwerking",
+    "dimensions": "Lengte: 4.6 meter, Breedte: 1.8 meter, Hoogte: 1.36 meter",
+    "price": 95000
+  },
+
+  {
+    "id": 4,
+    "image": "../Afbeeldingen/Autos/bmw-m4.jpg",
+    "name": "BMW M4 Competition",
+    "shortDescription": "Sport coupé",
+    "description": "De BMW M4 Competition is een krachtige sportcoupé die luxe, snelheid en agressief design perfect combineert. Dankzij de indrukwekkende twin-turbo motor levert deze wagen extreme prestaties en een unieke rijervaring. Het interieur is afgewerkt met premium materialen, sportstoelen en moderne technologie voor maximaal comfort. De aerodynamische lijnen en iconische BMW grille geven de wagen een opvallende uitstraling.",
+    "material": "Carbon details, premium leder interieur en aluminium afwerking",
+    "dimensions": "Lengte: 4.8 meter, Breedte: 1.9 meter, Hoogte: 1.4 meter",
+    "price": 89000
+  },
+
+  {
+    "id": 5,
+    "image": "../Afbeeldingen/Velgen/bbs.jpg",
+    "name": "BBS Velgen Set",
+    "shortDescription": "Premium velgen",
+    "description": "Deze hoogwaardige BBS velgen combineren een lichtgewicht design met maximale prestaties en een premium uitstraling. Dankzij de sterke maar lichte constructie verbeteren ze zowel de handling als de rijervaring van uw wagen. De sportieve look en professionele afwerking maken deze velgen perfect voor liefhebbers van performance auto's.",
+    "material": "Gesmeed aluminium met premium coating",
+    "dimensions": "20 inch velgen set",
+    "price": 2000
+  },
+
+  {
+    "id": 6,
+    "image": "../Afbeeldingen/Accessoires/spoiler.jpg",
+    "name": "Carbon Spoiler",
+    "shortDescription": "Performance onderdeel",
+    "description": "Deze carbon spoiler geeft uw wagen een agressieve sportieve uitstraling en verbetert tegelijkertijd de aerodynamische prestaties. Dankzij het lichtgewicht carbon materiaal blijft de wagen optimaal presteren zonder extra gewicht toe te voegen. Ideaal voor sportwagens en tuningprojecten.",
+    "material": "100% echt carbon fiber",
+    "dimensions": "Breedte: 145 cm",
+    "price": 850
+  }
+]

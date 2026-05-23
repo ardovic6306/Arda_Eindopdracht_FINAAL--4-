@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Contact | EliteCars</title>
+
+  <!-- CSS -->
+
+  <link rel="stylesheet"
+        href="../css/reset.css">
+
+  <link rel="stylesheet"
+        href="../css/general.css">
+
+  <link rel="stylesheet"
+        href="../css/Contact.css">
+
+  <!-- LEAFLET CSS -->
+
+  <link rel="stylesheet"
+        href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+</head>
+
+<body>
+
+<main class="contact-layout">
+
+  <!-- LEFT -->
+
+  <section class="left-section">
+
+    <!-- LOGO -->
+
+    <img src="../Afbeeldingen/Logo/logo.jpg"
+         alt="EliteCars Logo"
+         class="main-logo">
+
+    <!-- TEXT -->
+
+    <div class="contact-text">
+
+      <h1>
+        Contact Ons
+      </h1>
+
+      <p>
+        Heeft u vragen over onze auto's,
+        diensten of premium accessoires?
+        Neem gerust contact met ons op.
+      </p>
+
+    </div>
+
+    <!-- FORM -->
+
+    <form class="contact-form"
+          id="contact-form"
+          novalidate>
+
+      <div class="form-group">
+
+        <label for="naam"
+               class="sr-only">
+          Naam
+        </label>
+
+        <input type="text"
+               id="naam"
+               name="naam"
+               placeholder="Naam"
+               required>
+
+      </div>
+
+      <div class="form-group">
+
+        <label for="email"
+               class="sr-only">
+          E-mail
+        </label>
+
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="E-mail"
+               required>
+
+      </div>
+
+      <div class="form-group">
+
+        <label for="onderwerp"
+               class="sr-only">
+          Onderwerp
+        </label>
+
+        <select id="onderwerp"
+                name="onderwerp"
+                required>
+
+          <option value="">
+            Kies een optie
+          </option>
+
+          <option value="websitebouwer">
+            Websitebouwer
+          </option>
+
+          <option value="verantwoordelijke">
+            Verantwoordelijke
+          </option>
+
+        </select>
+
+      </div>
+
+      <div class="form-group">
+
+        <label for="bericht"
+               class="sr-only">
+          Bericht
+        </label>
+
+        <textarea id="bericht"
+                  name="bericht"
+                  placeholder="Bericht"
+                  required></textarea>
+
+      </div>
+
+      <p class="form-error"
+         id="form-error"
+         aria-live="polite">
+      </p>
+
+      <button type="submit">
+        Verzenden
+      </button>
+
+    </form>
+
+  </section>
+
+  <!-- RIGHT -->
+
+  <section class="right-section">
+
+    <!-- NAV -->
+
+    <header class="top-nav">
+
+      <nav>
+
+        <a href="../html/Homepage.html">
+          HOME
+        </a>
+
+        <a href="../html/Shop.html">
+          SHOP
+        </a>
+
+        <a href="../html/Contact.html">
+          CONTACT
+        </a>
+
+      </nav>
+
+      <!-- SEARCH -->
+
+      <div class="search-box">
+
+        <input type="text"
+               id="contact-search"
+               placeholder="Zoeken">
+
+      </div>
+
+    </header>
+
+    <!-- MAP -->
+
+    <div id="map"></div>
+
+  </section>
+
+</main>
+
+<footer class="footer">
+
+  <p>
+    © 2026 EliteCars
+  </p>
+
+</footer>
+
+<!-- LEAFLET JS -->
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="../js/leaflet.js"></script>
+
+<script src="../js/search.js"></script>
+
+<script src="../js/contact-form.js"></script>
+
+</body>
+</html>

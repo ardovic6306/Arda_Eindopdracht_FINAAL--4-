@@ -1,0 +1,29 @@
+/* Algemene reset en gedeelde stijlen */
+
+body {
+
+  max-width: 1440px;
+
+  margin: auto;
+
+  overflow-x: hidden;
+
+}
+
+img {
+
+  max-width: 100%;
+
+  display: block;
+
+}
+
+.footer {
+
+  text-align: center;
+
+  padding: 30px;
+
+  margin-top: 50px;
+
+}
